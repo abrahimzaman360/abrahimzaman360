@@ -7,18 +7,6 @@ This account is now read-only for the public.
     - Software Engineering. 
     - Lifelong learning.
     
-### Experience:
-    - Prev, Software Engineer at DoAZ AI
-    
-### What I use (Tech Stack):
-    - [Markdown/MDX](www.markdownguide.org).
-    - Docker, Kubernetes, Terraform, Ansible.
-    - MS Office, SQL, Python, Rust & JVM.
-    - Cloud (aws, azure)
-    - .env
-    ~ Sometimes:
-        - Web development.
-
 ### My Github status
 <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=46282325" target="_blank" style="display: block" align="center">
   <picture>
@@ -28,8 +16,7 @@ This account is now read-only for the public.
 </a>
       
 ### My interests:
-    - Myself.
-    - Data Engineering, SQLTHONIC (SQL and Python)
+    - Her (:
     - AI and Machine Learning.
     - Brain-Computer Interface (BCIs).
     - Linux but Distros (Ubuntu Fav).
