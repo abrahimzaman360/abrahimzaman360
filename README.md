@@ -1,4 +1,4 @@
-## Ibrahim Zaman (Account Deprecation Warning)
+## Ibrahim Zaman
 
 Note:
 This account is now read-only for the public.
