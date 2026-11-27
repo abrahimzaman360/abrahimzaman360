@@ -16,7 +16,6 @@ This account is now read-only for the public.
 </a>
       
 ### My interests:
-    - Her (:
     - AI and Machine Learning.
     - Brain-Computer Interface (BCIs).
     - Linux but Distros (Ubuntu Fav).
